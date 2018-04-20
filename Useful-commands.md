@@ -1,1 +1,8 @@
-Welcome to the kubernetes-act wiki!
+
+#kubeadm
+
+kubeadm token list
+
+
+
+#kubectl
