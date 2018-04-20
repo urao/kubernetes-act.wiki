@@ -1,11 +1,10 @@
-
-#kubeadm
+## kubeadm
 
 kubeadm token list
 
 
 
-#kubectl
+## kubectl
 kubectl get nodes
 kubectl cluster-info
 kubectl get cs
